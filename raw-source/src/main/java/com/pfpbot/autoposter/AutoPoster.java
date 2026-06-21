@@ -13,6 +13,7 @@ import org.slf4j.LoggerFactory;
 
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 import java.util.concurrent.*;
 
 public class AutoPoster {
@@ -23,6 +24,7 @@ public class AutoPoster {
     // Task key = guildId + ":" + category  (e.g. "123456789:anime")
     private final ScheduledExecutorService scheduler = Executors.newScheduledThreadPool(4);
     private final Map<String, ScheduledFuture<?>> tasks = new ConcurrentHashMap<>();
+    private final Set<String> posting = ConcurrentHashMap.newKeySet();
 
     private AutoPoster() {}
 
@@ -91,6 +93,14 @@ public class AutoPoster {
 
 
     private void post(String guildId, String category, JDA jda) {
+        String key = key(guildId, category);
+
+        // Skip if a post for this guild/category is already in flight
+        if (!posting.add(key)) {
+            log.debug("Post already in flight for {} — skipping tick.", key);
+            return;
+        }
+
         try {
             GuildSettings s = Database.get().getGuildCategory(guildId, category);
             if (s == null || !s.enabled()) {
@@ -122,6 +132,9 @@ public class AutoPoster {
 
             int nextIndex = (index + 1) % total;
 
+            // Advance index BEFORE sending so concurrent ticks never read the same value
+            Database.get().setPostIndex(guildId, category, nextIndex);
+
             channel.sendMessage("")
                     .useComponentsV2()
                     .setComponents(
@@ -131,13 +144,17 @@ public class AutoPoster {
                     )
                     .queue(
                             msg -> {
-                                Database.get().setPostIndex(guildId, category, nextIndex);
+                                posting.remove(key);
                                 log.info("Posted {} PFP #{} to guild {}.", category, index, guildId);
                             },
-                            err -> log.error("Failed to post to guild {} / {}.", guildId, category, err)
+                            err -> {
+                                posting.remove(key);
+                                log.error("Failed to post to guild {} / {}.", guildId, category, err);
+                            }
                     );
 
         } catch (Exception e) {
+            posting.remove(key);
             log.error("Unexpected error in autoposter for guild {} / {}.", guildId, category, e);
         }
     }
