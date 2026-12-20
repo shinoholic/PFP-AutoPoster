@@ -175,7 +175,7 @@ All dependencies are managed by Gradle and bundled into the fat JAR at build tim
 
 ## Credits
 
-**Developer** — [shinoholic](https://github.com/shinoholic) (Aegis)  
+**Developer** — [shinoholic](https://github.com/shinoholic) (Shin)  
 **Organisation** — [AeroX Development](https://github.com/AeroXDevs)
 
 ---
@@ -190,7 +190,7 @@ Join the AeroX Development Discord server for help, updates, and community suppo
 
 <div align="center">
 
-© 2026 shinoholic (Aegis) — AeroX Development. All rights reserved.  
+© 2026 shinoholic (Shin) — AeroX Development. All rights reserved.  
 See [LICENSE](./LICENSE) for usage terms.
 
 </div>
