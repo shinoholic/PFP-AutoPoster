@@ -1,5 +1,5 @@
 PFPAUTOPOSTER OPEN SOURCE LICENSE
-Copyright (c) 2026 itsfizys (Aegis) — AeroX Development
+Copyright (c) 2026 shinoholic (Aegis) — AeroX Development
 All rights reserved.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -7,9 +7,9 @@ All rights reserved.
 PROJECT INFORMATION
 ───────────────────
 Project:       PfpAutoposter
-Author:        itsfizys (Aegis)
+Author:        shinoholic (Aegis)
 Organization:  AeroX Development
-GitHub:        https://github.com/itsfizys
+GitHub:        https://github.com/shinoholic
 Support:       https://discord.gg/aerox (AeroX Development Discord Server)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -17,7 +17,7 @@ Support:       https://discord.gg/aerox (AeroX Development Discord Server)
 PREAMBLE
 ────────
 This license governs the use, modification, and distribution of the PfpAutoposter
-software project ("the Software"), authored and owned by itsfizys (Aegis) under
+software project ("the Software"), authored and owned by shinoholic (Aegis) under
 AeroX Development. By accessing, downloading, cloning, or otherwise using the
 Software, you agree to be bound by the terms and conditions set forth in this
 license. This is an open source license — you are free to use, modify, and
@@ -54,7 +54,7 @@ When distributing or publishing the Software (original or modified), you must:
   a) RETAIN COPYRIGHT NOTICES — Include the original copyright notice and this
      license in all copies or substantial portions of the Software.
 
-  b) ATTRIBUTE THE AUTHOR — You must give appropriate credit to itsfizys (Aegis)
+  b) ATTRIBUTE THE AUTHOR — You must give appropriate credit to shinoholic (Aegis)
      and AeroX Development, provide a link to the original repository, and
      indicate if changes were made. Attribution must be clear and prominent.
 
@@ -64,7 +64,7 @@ When distributing or publishing the Software (original or modified), you must:
 
   d) DOCUMENT CHANGES — If you modify the Software and distribute it, you must
      clearly state what changes were made and that the original work was authored
-     by itsfizys (Aegis) under AeroX Development.
+     by shinoholic (Aegis) under AeroX Development.
 
   e) NO MISREPRESENTATION — You may not represent yourself as the original author
      of the Software. You may not remove or obscure existing copyright notices
@@ -76,7 +76,7 @@ When distributing or publishing the Software (original or modified), you must:
 ─────────────────────────
 The original Software, including its source code, structure, architecture,
 logic, design, and documentation, remains the intellectual property of
-itsfizys (Aegis) and AeroX Development. This license grants you broad rights
+shinoholic (Aegis) and AeroX Development. This license grants you broad rights
 to use and build upon the Software, but does not transfer ownership of the
 original work.
 
@@ -131,4 +131,4 @@ the official AeroX Development Discord community:
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-© 2026 itsfizys (Aegis) — AeroX Development. Open Source.
+© 2026 shinoholic (Aegis) — AeroX Development. Open Source.

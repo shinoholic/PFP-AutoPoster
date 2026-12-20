@@ -62,7 +62,7 @@ All commands also work with the `!` prefix (e.g. `!setup`, `!help`).
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/itsfizys/PfpAutoposter.git
+git clone https://github.com/shinoholic/PfpAutoposter.git
 cd PfpAutoposter
 
 # 2. Edit the config
@@ -175,7 +175,7 @@ All dependencies are managed by Gradle and bundled into the fat JAR at build tim
 
 ## Credits
 
-**Developer** — [itsfizys](https://github.com/itsfizys) (Aegis)  
+**Developer** — [shinoholic](https://github.com/shinoholic) (Aegis)  
 **Organisation** — [AeroX Development](https://github.com/AeroXDevs)
 
 ---
@@ -190,7 +190,7 @@ Join the AeroX Development Discord server for help, updates, and community suppo
 
 <div align="center">
 
-© 2026 itsfizys (Aegis) — AeroX Development. All rights reserved.  
+© 2026 shinoholic (Aegis) — AeroX Development. All rights reserved.  
 See [LICENSE](./LICENSE) for usage terms.
 
 </div>
